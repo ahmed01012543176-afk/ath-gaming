@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>ATH Gaming | العب، نافس، اربح</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span>ATH</span> GAMING</a>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#contests">المسابقات</a>
+      <a href="#leaderboard">المتصدرون</a>
+      <a href="#about">عن المنصة</a>
+    </nav>
+    <button class="btn btn-outline" id="loginBtn">دخول اللاعب</button>
+    <button class="menu" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ULTIMATE CHALLENGE PLATFORM</p>
+        <h1>مش مجرد لعبة...<br><span>دي ساحة الأبطال</span></h1>
+        <p class="lead">ادخل المنافسة، اختبر مهاراتك، واصنع اسمك في عالم ATH Gaming.</p>
+        <div class="actions">
+          <a class="btn" href="#contests">اكتشف المسابقات</a>
+          <a class="btn btn-ghost" href="#leaderboard">شاهد المتصدرين</a>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <div class="orbit"></div>
+        <div class="mark">ATH<small>GAMING</small></div>
+      </div>
+      <div class="hero-foot">
+        <span>PLAY</span><i></i><span>COMPETE</span><i></i><span>WIN</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>01</strong><span>منصة واحدة</span></div>
+      <div><strong>∞</strong><span>تحديات لا تنتهي</span></div>
+      <div><strong>24/7</strong><span>روح المنافسة</span></div>
+    </section>
+
+    <section class="section" id="contests">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">CHOOSE YOUR BATTLE</p>
+          <h2>المسابقات والتحديات</h2>
+        </div>
+        <span class="tag">نسخة تجريبية</span>
+      </div>
+      <div class="cards">
+        <article class="contest-card">
+          <div class="card-icon">✦</div>
+          <span class="status">قريبًا</span>
+          <h3>تحدي اكتشف الاختلافات</h3>
+          <p>ركّز في التفاصيل واثبت إن عينك هي الأقوى.</p>
+          <div class="card-meta"><span>👥 10 لاعبين</span><span>🏆 جائزة تجريبية</span></div>
+          <button class="btn joinBtn">اعرف التفاصيل</button>
+        </article>
+        <article class="contest-card featured">
+          <div class="card-icon">♛</div>
+          <span class="status">قريبًا</span>
+          <h3>ساحة الأذكياء</h3>
+          <p>أسئلة وتحديات تحتاج سرعة بديهة وتركيز.</p>
+          <div class="card-meta"><span>👥 فرق ولاعبون</span><span>🏆 جوائز متنوعة</span></div>
+          <button class="btn joinBtn">اعرف التفاصيل</button>
+        </article>
+        <article class="contest-card">
+          <div class="card-icon">⚔</div>
+          <span class="status">قريبًا</span>
+          <h3>بطولة الأبطال</h3>
+          <p>نافس أفضل اللاعبين واصعد إلى القمة.</p>
+          <div class="card-meta"><span>👥 تسجيل لاحقًا</span><span>🏆 كأس البطولة</span></div>
+          <button class="btn joinBtn">اعرف التفاصيل</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="leader section" id="leaderboard">
+      <div class="section-head">
+        <div><p class="eyebrow">HALL OF FAME</p><h2>لوحة الشرف</h2></div>
+      </div>
+      <div class="empty-board">
+        <span>♛</span>
+        <h3>مكانك بين الأبطال مستنيك</h3>
+        <p>سيظهر ترتيب اللاعبين والفائزين هنا بعد إطلاق المسابقات.</p>
+      </div>
+    </section>
+
+    <section class="callout" id="about">
+      <p class="eyebrow">YOUR GAME. YOUR GLORY.</p>
+      <h2>جاهز تثبت إنك الأفضل؟</h2>
+      <p>ATH Gaming — المنافسة تبدأ من هنا.</p>
+      <a class="btn" href="#contests">استكشف التحديات</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#"><span>ATH</span> GAMING</a>
+    <p>© 2026 ATH Gaming. جميع الحقوق محفوظة.</p>
+    <small>منصة تجريبية قيد التطوير.</small>
+  </footer>
+
+  <dialog id="infoDialog">
+    <button class="close" id="closeDialog">×</button>
+    <p class="eyebrow">ATH GAMING</p>
+    <h2 id="dialogTitle">أهلًا بك</h2>
+    <p id="dialogText">هذه نسخة العرض الأولى.</p>
+    <button class="btn" id="okDialog">تمام</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
